@@ -7,9 +7,9 @@ It comes two ways: a web app where you edit the sheet and watch every video play
 ## What it shows
 
 - Pushing a template folder (`data.json`, its images and [text fitting](https://codeartworks.com/docs/blitframe/text-fitting) rules) to a project, and reusing it on every run.
-- Finding layers by name with [`GET /v1/versions/{id}/layers`](https://codeartworks.com/docs/blitframe/editing#editable-layers).
+- Finding layers by name with [`GET /v1/versions/{id}/layers`](https://codeartworks.com/docs/blitframe/layers#editable-layers).
 - [Uploading](https://codeartworks.com/docs/blitframe/uploads) a photo per row.
-- One [batch render](https://codeartworks.com/docs/blitframe/editing#many-videos-from-a-data-sheet) for the whole sheet, with text and image [replacements](https://codeartworks.com/docs/blitframe/editing#replacements) per row and an `Idempotency-Key`.
+- One [batch render](https://codeartworks.com/docs/blitframe/renders#many-videos-from-a-data-sheet) for the whole sheet, with text and image [replacements](https://codeartworks.com/docs/blitframe/layers#replacements) per row and an `Idempotency-Key`.
 - Following every render with one status call, playing each video over [live HLS](https://codeartworks.com/docs/blitframe/renders#live-hls) while it renders, and packing them into one [ZIP](https://codeartworks.com/docs/blitframe/renders#download-many-videos-as-one-zip).
 
 ## Run it
